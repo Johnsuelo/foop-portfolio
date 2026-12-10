@@ -53,26 +53,26 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basics fundamentals of simple coding with Java.
 - **What was hard, and what helped:** BMI Check
-- **My best program here:** [Samal Day Trip Budget (Hard)](01-Java-Basics)
+- **My best program here:** [SueloBMI](01-Java-Basics)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** I learned on the different structures when it comes to scaffolding, making decisions and cases, looping scenarios, and nested loops.
+- **What was hard, and what helped:** Daily Step Tracker
+- **My best program here:** [SueloCanteenMeal](02-Control-Structures)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** I learned on how arrays can store multiple values of the same data type in order for the code to be flexible.
+- **What was hard, and what helped:** A Hands-On Activity
+- **My best program here:** [SueloClassification](03-Methods-and-Arrays)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned that this was the start for Object-oriented Programming, and also connected two classes as one is like a blueprint.
+- **What was hard, and what helped:** School Coop Iteam
 - **My best program here:** [link to the file](04-Classes-and-Objects)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
+- **What I learned:** I learned about how to make multiple classes and connecting them as a superclass to a subclass with the keyword "super".
+- **What was hard, and what helped:** School Coop Item (Inheritance)
 - **My best program here:** [link to the file](05-Inheritance)
 
 ---
@@ -80,10 +80,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
-
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
+Pre-CS may have helped me choose my college course but with how it actually shows that there is a series of structures that may overhwelm me whenever I code, and it would really put me down. With how the on demand jobs are rising, it may have forced me to go through programming. Still, I was able to enjoy how each program that I code works.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+My advice to an incoming Grade 11 Pre-CS learner is if you are serious with computer studies, please put your effort into studying and loving the subjects, and enjoy as you go through series of ups and downs in computer studies.
