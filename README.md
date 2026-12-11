@@ -50,22 +50,22 @@ The program that almost made me give up was *Inheritance*, knowing that Classes 
 
 
 ### Topic 1: Java Basics
-- **What I learned:** I learned the basics fundamentals of simple coding with Java.
+- **What I learned:** I learned the basics fundamentals of simple coding with Java, knowing the different variables and data types, type casting, print format, and scanner as well.
 - **What was hard, and what helped:** **BMI Check** was difficult for me because of using **Boolean**, but because of it, I was able to master Boolean and decision making.
 - **My best program here:** [SueloBMI](https://github.com/Johnsuelo/foop-portfolio/blob/main/01-Java-Basics/BMI%20Check%20(Easy)/SueloBMI.java)
 
 ### Topic 2: Control Structures
-- **What I learned:** I learned on the different structures when it comes to scaffolding, making decisions and cases, looping scenarios, and nested loops.
+- **What I learned:** I learned on the different structures when it comes to scaffolding, making decisions and cases (If-Else, If-elseIf-Else, sand switch), looping statements (For, While, and Do-While), and nested loops with break and continue.
 - **What was hard, and what helped:** **Daily Step Tracker** introduced me to looping which had a syntax that I could not familiarize myself with, but I managed to practice most of it with samples.
 - **My best program here:** [SueloCanteenMeal](https://github.com/Johnsuelo/foop-portfolio/blob/main/02-Control-Structures/Control%20Structures%20Proper/Canteen%20Meal%20Order/SueloCanteenMeal.java)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** I learned on how arrays can store multiple values of the same data type in order for the code to be flexible.
+- **What I learned:** I learned on how arrays can store multiple values of the same data type and parameters in order for a code to be flexible.
 - **What was hard, and what helped:** The **Hands-On Activity** that was provided to me was difficult with new arrays I had to learn, but it gave me a new knowledge of technique when programming with Java.
 - **My best program here:** [SueloClassification](https://github.com/Johnsuelo/foop-portfolio/blob/main/03-Methods-and-Arrays/Grade%20Classificiation/SueloClassification.java)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** I learned that this was the start for Object-oriented Programming, and also connected two classes as one is like a blueprint.
+- **What I learned:** I learned that this was the start for Object-oriented Programming, connecting two classes.
 - **What was hard, and what helped:** **School Coop Item** itself was difficult since it has multiple classes that I have connect, but with this, I was able to learn the basics of OOP.
 - **My best program here:** [School Coop Item](https://github.com/Johnsuelo/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item)
 
