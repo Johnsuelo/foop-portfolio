@@ -8,7 +8,7 @@
 
 ## About Me
 
-Hi! I'm John Denmar H. Suelo, I am an aspiring Grade 12 Pre-Cs learner who is ready to take on problems with Java. I am also hoping to take on more challenges that can prepare me for Bachelor in Information Technology hoping to become a Cloud Engineer.
+Hi! I'm John Denmar H. Suelo, I am an aspiring Grade 12 Pre-CS learner who is ready to take on problems with Java. I am also hoping to take on more challenges that can prepare me for Bachelor in Information Technology hoping to become a Cloud Engineer.
 
 ---
 
