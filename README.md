@@ -58,22 +58,22 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 2: Control Structures
 - **What I learned:** I learned on the different structures when it comes to scaffolding, making decisions and cases, looping scenarios, and nested loops.
 - **What was hard, and what helped:** Daily Step Tracker
-- **My best program here:** [SueloCanteenMeal](02-Control-Structures)
+- **My best program here:** [SueloCanteenMeal](https://github.com/Johnsuelo/foop-portfolio/blob/main/02-Control-Structures/Control%20Structures%20Proper/Canteen%20Meal%20Order/SueloCanteenMeal.java)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned on how arrays can store multiple values of the same data type in order for the code to be flexible.
 - **What was hard, and what helped:** A Hands-On Activity
-- **My best program here:** [SueloClassification](03-Methods-and-Arrays)
+- **My best program here:** [SueloClassification](https://github.com/Johnsuelo/foop-portfolio/blob/main/03-Methods-and-Arrays/Grade%20Classificiation/SueloClassification.java)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** I learned that this was the start for Object-oriented Programming, and also connected two classes as one is like a blueprint.
 - **What was hard, and what helped:** School Coop Iteam
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **My best program here:** [School Coop Item](https://github.com/Johnsuelo/foop-portfolio/tree/main/04-Classes-and-Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
 - **What I learned:** I learned about how to make multiple classes and connecting them as a superclass to a subclass with the keyword "super".
 - **What was hard, and what helped:** School Coop Item (Inheritance)
-- **My best program here:** [link to the file](05-Inheritance)
+- **My best program here:** [School Coop Item (Inheritance)](https://github.com/Johnsuelo/foop-portfolio/tree/main/05-Inheritance/School%20Coop%20Item%20(Inheritance))
 
 ---
 
