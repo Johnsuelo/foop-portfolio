@@ -79,7 +79,7 @@ The program that almost made me give up was *Inheritance*, knowing that Classes 
 ## Final Reflection
 
 ### Did Pre-CS help me choose my college course?
-Pre-CS may have helped me choose my college course but with how it actually shows that there is a series of structures that may overhwelm me whenever I code, and it would really put me down. With how the on demand jobs are rising, it may have forced me to go through programming. Still, I was able to enjoy how each program that I code works.
+Pre-CS may have helped me choose my college course but with how it actually shows that there is a series of structures that may overwhelm me whenever I code, and it would really put me down. With how the on demand jobs are rising, it may have forced me to go through programming. Still, I was able to enjoy how each program that I code works.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-My advice to an incoming Grade 11 Pre-CS learner is if you are serious with computer studies, please put your effort into studying and loving the subjects, and enjoy as you go through series of ups and downs in computer studies.
+My advice to an incoming Grade 11 Pre-CS learner is if you are serious with computer studies, please put your effort into studying and loving the subjects, and enjoy as you go through series of ups and downs in computer studies. It may start stressful or overwhelming with how much structure or syntax you have to study or familiarize yourself with, but its part of your journey if you want to pursue computer studies. Putting your effort to something will eventually make you realize that the tiring days, especially when it comes to programming and seeing that your code has no errors will be one of the best feelings that you will get. So don't force yourself and make sure to love what you do always. God Bless as always!
